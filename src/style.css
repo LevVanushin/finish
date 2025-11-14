@@ -1,0 +1,7 @@
+@import './reset.css';
+
+body{
+  background-color: #161516;
+  padding: 54px 70px 67px 70px;
+  font-family: "Montserrat", sans-serif;
+}
